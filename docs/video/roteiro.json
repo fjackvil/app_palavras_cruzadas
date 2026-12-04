@@ -3,7 +3,8 @@
   "id": "01_abertura",
   "voz": "fernando",
   "titulo": "Palavras Cruzadas",
-  "fala": "Gosta de palavras cruzadas? Este app tem cruzadas e caça-palavras em português, para todas as idades."
+  "fala": "Gosta de palavras cruzadas? Este app tem cruzadas e caça-palavras em português, para todas as idades.",
+  "voz_texto": "Gosta de palavras cruzadas? Esse app tem cruzadas e caça-palavras em português, para todas as idades."
  },
  {
   "id": "02_jogador",
