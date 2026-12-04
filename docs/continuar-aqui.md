@@ -1,6 +1,6 @@
 # Onde paramos e como continuar
 
-Última atualização: 23/11/2026.
+Última atualização: 04/12/2026.
 
 Este arquivo tem duas partes:
 
@@ -57,6 +57,11 @@ Para testar: 124 testes automáticos, todos passando (`flutter test` dentro de `
 
 **Pendências**
 
+- [x] **04/12/2026: pedido de acesso de produção enviado** (teste fechado cumpriu os 3 requisitos: versão publicada, 12+ testadores, 14 dias). O Google responde por e-mail ao vileladigit@gmail.com, em geral em até 7 dias. Android vitals sem falhas nem ANRs nos 28 dias anteriores.
+- [ ] **Quando a produção for liberada:** criar a versão de produção com o pacote **1.0.1+2** (contato novo) nos países de língua portuguesa (Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé e Príncipe, Timor-Leste e, se aparecer na lista, Macau). Gerar o pacote de novo com `tool/pacote.sh loja` se `app/build` tiver sido apagado. Depois do lançamento, desmarcar a lista "Testadores" do Teste de licença.
+- [x] Preço do Premium: **R$ 9,90** no Brasil e **€ 2,99** em Portugal (mudado em 04/12/2026); demais países pela conversão do Google. Compra de teste confirmada no celular pelo Fernando.
+- [ ] Vídeo explicativo para redes sociais (em andamento em outra sessão, `docs/video/`). Link para postar: https://play.google.com/store/apps/details?id=com.vileladigit.palavrascruzadas (só funciona para o público depois da produção).
+- [ ] Outros idiomas: ficam para a versão 1.1. Diferente do Consumo em Cruzeiros, aqui cada idioma precisa de um banco de palavras próprio (64 temas, 3.224 palavras e cerca de 9.700 dicas em português), além da interface.
 - [ ] **Versão 1.0.1+2 pronta, ainda NÃO enviada** (23/11/2026). Muda só o contato: fernando.vilela@vileladigit.com.br e site vileladigit.com.br (tela Sobre, política e termos). O Fernando decidiu enviar só depois que o teste fechado terminar e o Google aprovar a produção. Antes de enviar, gerar o pacote de novo com `tool/pacote.sh loja`, porque o `app/build` não fica guardado. O contato da página da loja na Play Console já foi trocado e publicado; o cadastro da conta continua com vileladigit@gmail.com.
 - [x] 18/11/2026 (teste no S25 Ultra): barra do Android não tampa mais o app; sons e vibração no fim do jogo; Ranking pessoal na primeira tela; nível Pequenos (4 a 5 anos); textos sem "família". Detalhes em `docs/especificacao.md`. Conferido num emulador Android 16 com os 3 botões (`Android16_botoes`).
 - [x] Código ofuscado nos pacotes (`tool/pacote.sh`), 18/11/2026. Conferido: os nomes somem do código compilado e o app funciona igual.
