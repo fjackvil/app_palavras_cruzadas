@@ -1,7 +1,7 @@
 [
  {
   "id": "01_abertura",
-  "voz": "alice",
+  "voz": "fernando",
   "titulo": "Palavras Cruzadas",
   "fala": "Gosta de palavras cruzadas? Este app tem cruzadas e caça-palavras em português, para todas as idades."
  },
@@ -13,7 +13,7 @@
  },
  {
   "id": "03_temas",
-  "voz": "alice",
+  "voz": "fernando",
   "titulo": "2. Escolha os temas",
   "fala": "São sessenta e quatro temas: animais, futebol, comidas, história e muito mais. Escolha um, vários, ou jogue misturado."
  },
@@ -25,7 +25,7 @@
  },
  {
   "id": "05_caca",
-  "voz": "alice",
+  "voz": "fernando",
   "titulo": "4. Caça-palavras",
   "fala": "Já no caça-palavras, é só arrastar o dedo sobre as letras. As palavras ficam escondidas em todas as direções."
  },
@@ -37,7 +37,7 @@
  },
  {
   "id": "07_recordes",
-  "voz": "alice",
+  "voz": "fernando",
   "titulo": "6. Recordes e conquistas",
   "fala": "Acompanhe seus pontos da semana, bata seus recordes e ganhe medalhas."
  },
@@ -49,7 +49,7 @@
  },
  {
   "id": "09_pequenos",
-  "voz": "alice",
+  "voz": "fernando",
   "titulo": "8. Nível Pequenos",
   "fala": "E para os pequenos, a partir de quatro anos, a dica é um desenho, e a primeira letra já vem escrita."
  },

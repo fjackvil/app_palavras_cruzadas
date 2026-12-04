@@ -3,7 +3,7 @@
 Vídeo vertical (1080x1920, ~1min25) mostrando o app em uso: criar o jogador, escolher temas, jogar uma cruzada
 (dica, cruzamento, revelar letra), caça-palavras, desafio do dia com a sequência 🔥, recordes e conquistas,
 compartilhar o resultado, o nível Pequenos e o encerramento "Baixe na Play Store". Mesmo processo e estilo do vídeo
-do Consumo em Cruzeiros: narração com as vozes do Fernando e da Alice (repo `voz`), legendas pelo Whisper e montagem
+do Consumo em Cruzeiros: narração só com a voz do Fernando (repo `voz`; a pedido dele, sem a Alice), legendas pelo Whisper e montagem
 com ffmpeg no servidor-fernando (`~/video-palavras`).
 
 Link para postar junto: https://play.google.com/store/apps/details?id=com.vileladigit.palavrascruzadas
