@@ -13,45 +13,47 @@ Alternativa, se quiser que a busca por "caça-palavras" também ache o app: `Cru
 ## Descrição curta (até 80 caracteres)
 
 ```
-Cruzadas e caça-palavras em português, para todas as idades. Sem anúncios!
+Cruzadas e caça-palavras em português, com temas e níveis para todas as idades.
 ```
 
 ## Descrição completa (até 4.000 caracteres)
 
+Versão de 05/12/2026, reescrita depois que o Google rejeitou a primeira por "promoção na página da loja" (política de metadados). Regras seguidas: sem emojis, sem títulos em maiúsculas, sem "grátis", "sem anúncios", "ranking", "melhor" e sem frases de chamada.
+
 ```
-Palavras cruzadas e caça-palavras em português, do jeito que você gosta: com temas que você escolhe, níveis para todas as idades e nenhum anúncio.
+Palavras cruzadas e caça-palavras em português, com temas à sua escolha e níveis para crianças a partir de 4 anos e para adultos.
 
-✏️ PALAVRAS CRUZADAS
-Toque numa casa, leia a dica e escreva. Tocou numa letra que cruza duas palavras? A dica muda para a outra. Se travar, peça uma letra ou a palavra inteira.
+Palavras cruzadas
+Toque numa casa, leia a dica e escreva a resposta. Numa letra que cruza duas palavras, a dica muda para a outra. Se precisar, peça uma letra ou a palavra inteira.
 
-🔍 CAÇA-PALAVRAS
-Arraste o dedo sobre as letras para marcar a palavra. Elas se escondem na horizontal, na vertical, na diagonal e até de trás para frente.
+Caça-palavras
+Arraste o dedo sobre as letras para marcar a palavra. As palavras ficam na horizontal, na vertical, na diagonal e também de trás para frente.
 
-🧸 DOS 4 ANOS AO ADULTO
-• Pequenos (4 a 5 anos): a dica é um desenho e a primeira letra já vem escrita.
-• Leve, Médio, Difícil e Super difícil: grades e palavras maiores a cada nível.
-A idade só sugere o nível; você muda quando quiser. Mandou bem? O app oferece subir de nível.
+Níveis
+Pequenos (4 a 5 anos): a dica é um desenho e a primeira letra já vem escrita.
+Leve, Médio, Difícil e Super difícil: grades e palavras maiores a cada nível.
+A idade sugere um nível, que pode ser trocado a qualquer momento. Quando o jogador vai bem, o app sugere passar para o nível seguinte.
 
-📚 64 TEMAS EM 12 CATEGORIAS
-Animais, países, comidas, futebol, dinossauros, folclore, história do Brasil, ciência, música, cinema e muito mais. Escolha um tema, vários, ou jogue misturado. Crianças só veem temas próprios para a idade.
+Temas
+64 temas em 12 categorias, como animais, países, comidas, futebol, dinossauros, folclore, história do Brasil, ciência, música e cinema. Jogue um tema, vários ou todos misturados. Crianças veem só temas adequados para a idade.
 
-📅 DESAFIO DO DIA
-Todo dia uma cruzada e um caça-palavras novos, a mesma grade para todo mundo no mesmo nível. Jogue todo dia e aumente a sua sequência 🔥.
+Desafio do dia
+Todo dia há uma cruzada e um caça-palavras novos, com a mesma grade para todos os jogadores do mesmo nível. O app conta quantos dias seguidos você jogou.
 
-🏅 RANKING PESSOAL, RECORDES E CONQUISTAS
-Veja seus pontos da semana, sua melhor partida e se você está melhor que na semana passada. Bata seus recordes e ganhe medalhas.
+Pontos, recordes e conquistas
+Acompanhe seus pontos da semana, sua partida com mais pontos e a comparação com a semana anterior. Recordes e medalhas registram o seu progresso.
 
-💬 DESAFIE OS AMIGOS
-Terminou? Mande seu resultado pelo WhatsApp com um toque.
+Compartilhar resultado
+Ao terminar uma partida, você pode enviar o resultado para os amigos pelo WhatsApp.
 
-🙋 MAIS DE UM JOGADOR NO MESMO CELULAR
-Cada um com seu nome, seu desenho ou sua foto, seu nível e seus pontos.
+Vários jogadores no mesmo celular
+Cada jogador tem nome, desenho ou foto, nível e pontos próprios.
 
-🔒 SUA PRIVACIDADE
-Não precisa de conta, login nem e-mail. Seus jogadores, fotos e pontos ficam só no seu celular: nada é enviado para nós. Sem anúncios e sem rastreamento.
+Privacidade
+O app não pede conta, login nem e-mail. Jogadores, fotos e pontos ficam guardados só no celular e não são enviados para nós.
 
-⭐ GRÁTIS OU PREMIUM
-O plano grátis tem os níveis Pequenos, Leve e Médio, um tema por categoria, 3 desafios e 3 dicas por dia. O Premium é uma compra única, sem mensalidade, que libera tudo: todos os níveis e temas, desafios e dicas sem limite e até 5 jogadores. Antes da compra, o app faz uma pergunta para um adulto, para evitar compras por engano.
+Premium
+Sem o Premium, o app oferece os níveis Pequenos, Leve e Médio, um tema por categoria, 3 desafios e 3 dicas por dia. O Premium é uma compra única no app, sem assinatura, e libera todos os níveis e temas, desafios e dicas sem limite e até 5 jogadores. Antes da compra, o app faz uma pergunta para confirmar que é um adulto.
 ```
 
 ## Outros campos da página
