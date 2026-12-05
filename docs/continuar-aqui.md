@@ -1,6 +1,6 @@
 # Onde paramos e como continuar
 
-Última atualização: 04/12/2026.
+Última atualização: 05/12/2026.
 
 Este arquivo tem duas partes:
 
@@ -58,7 +58,8 @@ Para testar: 124 testes automáticos, todos passando (`flutter test` dentro de `
 **Pendências**
 
 - [x] **04/12/2026: pedido de acesso de produção enviado** (teste fechado cumpriu os 3 requisitos: versão publicada, 12+ testadores, 14 dias). O Google responde por e-mail ao vileladigit@gmail.com, em geral em até 7 dias. Android vitals sem falhas nem ANRs nos 28 dias anteriores.
-- [ ] **Quando a produção for liberada:** criar a versão de produção com o pacote **1.0.1+2** (contato novo) nos países de língua portuguesa (Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé e Príncipe, Timor-Leste e, se aparecer na lista, Macau). Gerar o pacote de novo com `tool/pacote.sh loja` se `app/build` tiver sido apagado. Depois do lançamento, desmarcar a lista "Testadores" do Teste de licença.
+- [x] **05/12/2026: produção liberada pelo Google.** Versão de produção **2 (1.0.1)** criada (notas em pt-BR) em 7 países: Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau e Macau (São Tomé e Príncipe e Timor-Leste não existem na lista do Google Play). Lançamento completo, publicação gerenciada desligada: publica sozinha quando o Google aprovar.
+- [ ] Depois que o app estiver no ar: desmarcar a lista "Testadores" do Teste de licença; postar o vídeo (`docs/video/`) com o link da loja; guardar `app/simbolos/1.0.1+2-loja/` no Drive.
 - [x] Preço do Premium: **R$ 9,90** no Brasil e **€ 2,99** em Portugal (mudado em 04/12/2026); demais países pela conversão do Google. Compra de teste confirmada no celular pelo Fernando.
 - [ ] Vídeo explicativo para redes sociais (em andamento em outra sessão, `docs/video/`). Link para postar: https://play.google.com/store/apps/details?id=com.vileladigit.palavrascruzadas (só funciona para o público depois da produção).
 - [ ] Outros idiomas: ficam para a versão 1.1. Diferente do Consumo em Cruzeiros, aqui cada idioma precisa de um banco de palavras próprio (64 temas, 3.224 palavras e cerca de 9.700 dicas em português), além da interface.
